@@ -1,0 +1,626 @@
+[
+  {
+    "name": "Product 1",
+    "description": "Sample product description",
+    "price": 2023,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 17,
+    "images": []
+  },
+  {
+    "name": "Product 2",
+    "description": "Sample product description",
+    "price": 4211,
+    "categories": [
+      "Books"
+    ],
+    "stock": 47,
+    "images": []
+  },
+  {
+    "name": "Product 3",
+    "description": "Sample product description",
+    "price": 1878,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 27,
+    "images": []
+  },
+  {
+    "name": "Product 4",
+    "description": "Sample product description",
+    "price": 719,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 13,
+    "images": []
+  },
+  {
+    "name": "Product 5",
+    "description": "Sample product description",
+    "price": 4010,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 12,
+    "images": []
+  },
+  {
+    "name": "Product 6",
+    "description": "Sample product description",
+    "price": 9127,
+    "categories": [
+      "Books",
+      "Fashion"
+    ],
+    "stock": 37,
+    "images": []
+  },
+  {
+    "name": "Product 7",
+    "description": "Sample product description",
+    "price": 4756,
+    "categories": [
+      "Toys"
+    ],
+    "stock": 10,
+    "images": []
+  },
+  {
+    "name": "Product 8",
+    "description": "Sample product description",
+    "price": 7123,
+    "categories": [
+      "Home",
+      "Books"
+    ],
+    "stock": 13,
+    "images": []
+  },
+  {
+    "name": "Product 9",
+    "description": "Sample product description",
+    "price": 5713,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 24,
+    "images": []
+  },
+  {
+    "name": "Product 10",
+    "description": "Sample product description",
+    "price": 1783,
+    "categories": [
+      "Toys",
+      "Home"
+    ],
+    "stock": 38,
+    "images": []
+  },
+  {
+    "name": "Product 11",
+    "description": "Sample product description",
+    "price": 4532,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 29,
+    "images": []
+  },
+  {
+    "name": "Product 12",
+    "description": "Sample product description",
+    "price": 8984,
+    "categories": [
+      "Fashion"
+    ],
+    "stock": 5,
+    "images": []
+  },
+  {
+    "name": "Product 13",
+    "description": "Sample product description",
+    "price": 9243,
+    "categories": [
+      "Toys",
+      "Beauty"
+    ],
+    "stock": 39,
+    "images": []
+  },
+  {
+    "name": "Product 14",
+    "description": "Sample product description",
+    "price": 6124,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 4,
+    "images": []
+  },
+  {
+    "name": "Product 15",
+    "description": "Sample product description",
+    "price": 949,
+    "categories": [
+      "Toys"
+    ],
+    "stock": 18,
+    "images": []
+  },
+  {
+    "name": "Product 16",
+    "description": "Sample product description",
+    "price": 1506,
+    "categories": [
+      "Toys"
+    ],
+    "stock": 6,
+    "images": []
+  },
+  {
+    "name": "Product 17",
+    "description": "Sample product description",
+    "price": 6426,
+    "categories": [
+      "Fashion",
+      "Beauty"
+    ],
+    "stock": 23,
+    "images": []
+  },
+  {
+    "name": "Product 18",
+    "description": "Sample product description",
+    "price": 2863,
+    "categories": [
+      "Home",
+      "Books"
+    ],
+    "stock": 42,
+    "images": []
+  },
+  {
+    "name": "Product 19",
+    "description": "Sample product description",
+    "price": 4573,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 40,
+    "images": []
+  },
+  {
+    "name": "Product 20",
+    "description": "Sample product description",
+    "price": 3002,
+    "categories": [
+      "Books"
+    ],
+    "stock": 29,
+    "images": []
+  },
+  {
+    "name": "Product 21",
+    "description": "Sample product description",
+    "price": 6415,
+    "categories": [
+      "Beauty",
+      "Toys"
+    ],
+    "stock": 35,
+    "images": []
+  },
+  {
+    "name": "Product 22",
+    "description": "Sample product description",
+    "price": 3797,
+    "categories": [
+      "Toys",
+      "Electronics"
+    ],
+    "stock": 14,
+    "images": []
+  },
+  {
+    "name": "Product 23",
+    "description": "Sample product description",
+    "price": 724,
+    "categories": [
+      "Fashion",
+      "Home"
+    ],
+    "stock": 4,
+    "images": []
+  },
+  {
+    "name": "Product 24",
+    "description": "Sample product description",
+    "price": 3655,
+    "categories": [
+      "Books",
+      "Beauty"
+    ],
+    "stock": 31,
+    "images": []
+  },
+  {
+    "name": "Product 25",
+    "description": "Sample product description",
+    "price": 6681,
+    "categories": [
+      "Books",
+      "Home"
+    ],
+    "stock": 8,
+    "images": []
+  },
+  {
+    "name": "Product 26",
+    "description": "Sample product description",
+    "price": 4239,
+    "categories": [
+      "Beauty",
+      "Sports"
+    ],
+    "stock": 27,
+    "images": []
+  },
+  {
+    "name": "Product 27",
+    "description": "Sample product description",
+    "price": 9759,
+    "categories": [
+      "Home",
+      "Books"
+    ],
+    "stock": 8,
+    "images": []
+  },
+  {
+    "name": "Product 28",
+    "description": "Sample product description",
+    "price": 8547,
+    "categories": [
+      "Electronics",
+      "Toys"
+    ],
+    "stock": 7,
+    "images": []
+  },
+  {
+    "name": "Product 29",
+    "description": "Sample product description",
+    "price": 2703,
+    "categories": [
+      "Toys"
+    ],
+    "stock": 43,
+    "images": []
+  },
+  {
+    "name": "Product 30",
+    "description": "Sample product description",
+    "price": 7115,
+    "categories": [
+      "Fashion"
+    ],
+    "stock": 24,
+    "images": []
+  },
+  {
+    "name": "Product 31",
+    "description": "Sample product description",
+    "price": 9962,
+    "categories": [
+      "Sports",
+      "Home"
+    ],
+    "stock": 35,
+    "images": []
+  },
+  {
+    "name": "Product 32",
+    "description": "Sample product description",
+    "price": 387,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 34,
+    "images": []
+  },
+  {
+    "name": "Product 33",
+    "description": "Sample product description",
+    "price": 4570,
+    "categories": [
+      "Electronics",
+      "Home"
+    ],
+    "stock": 27,
+    "images": []
+  },
+  {
+    "name": "Product 34",
+    "description": "Sample product description",
+    "price": 2790,
+    "categories": [
+      "Electronics",
+      "Beauty"
+    ],
+    "stock": 46,
+    "images": []
+  },
+  {
+    "name": "Product 35",
+    "description": "Sample product description",
+    "price": 4514,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 6,
+    "images": []
+  },
+  {
+    "name": "Product 36",
+    "description": "Sample product description",
+    "price": 5088,
+    "categories": [
+      "Books"
+    ],
+    "stock": 23,
+    "images": []
+  },
+  {
+    "name": "Product 37",
+    "description": "Sample product description",
+    "price": 2845,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 20,
+    "images": []
+  },
+  {
+    "name": "Product 38",
+    "description": "Sample product description",
+    "price": 8204,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 23,
+    "images": []
+  },
+  {
+    "name": "Product 39",
+    "description": "Sample product description",
+    "price": 5237,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 15,
+    "images": []
+  },
+  {
+    "name": "Product 40",
+    "description": "Sample product description",
+    "price": 9494,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 46,
+    "images": []
+  },
+  {
+    "name": "Product 41",
+    "description": "Sample product description",
+    "price": 8161,
+    "categories": [
+      "Toys"
+    ],
+    "stock": 34,
+    "images": []
+  },
+  {
+    "name": "Product 42",
+    "description": "Sample product description",
+    "price": 2259,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 30,
+    "images": []
+  },
+  {
+    "name": "Product 43",
+    "description": "Sample product description",
+    "price": 9206,
+    "categories": [
+      "Home"
+    ],
+    "stock": 33,
+    "images": []
+  },
+  {
+    "name": "Product 44",
+    "description": "Sample product description",
+    "price": 7131,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 48,
+    "images": []
+  },
+  {
+    "name": "Product 45",
+    "description": "Sample product description",
+    "price": 3494,
+    "categories": [
+      "Fashion",
+      "Beauty"
+    ],
+    "stock": 41,
+    "images": []
+  },
+  {
+    "name": "Product 46",
+    "description": "Sample product description",
+    "price": 6317,
+    "categories": [
+      "Sports",
+      "Fashion"
+    ],
+    "stock": 7,
+    "images": []
+  },
+  {
+    "name": "Product 47",
+    "description": "Sample product description",
+    "price": 4260,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 21,
+    "images": []
+  },
+  {
+    "name": "Product 48",
+    "description": "Sample product description",
+    "price": 543,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 14,
+    "images": []
+  },
+  {
+    "name": "Product 49",
+    "description": "Sample product description",
+    "price": 316,
+    "categories": [
+      "Beauty"
+    ],
+    "stock": 40,
+    "images": []
+  },
+  {
+    "name": "Product 50",
+    "description": "Sample product description",
+    "price": 1163,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 2,
+    "images": []
+  },
+  {
+    "name": "Product 51",
+    "description": "Sample product description",
+    "price": 5612,
+    "categories": [
+      "Sports"
+    ],
+    "stock": 15,
+    "images": []
+  },
+  {
+    "name": "Product 52",
+    "description": "Sample product description",
+    "price": 4761,
+    "categories": [
+      "Books",
+      "Sports"
+    ],
+    "stock": 8,
+    "images": []
+  },
+  {
+    "name": "Product 53",
+    "description": "Sample product description",
+    "price": 9554,
+    "categories": [
+      "Books",
+      "Fashion"
+    ],
+    "stock": 26,
+    "images": []
+  },
+  {
+    "name": "Product 54",
+    "description": "Sample product description",
+    "price": 3318,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 42,
+    "images": []
+  },
+  {
+    "name": "Product 55",
+    "description": "Sample product description",
+    "price": 7261,
+    "categories": [
+      "Fashion",
+      "Toys"
+    ],
+    "stock": 29,
+    "images": []
+  },
+  {
+    "name": "Product 56",
+    "description": "Sample product description",
+    "price": 1086,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 25,
+    "images": []
+  },
+  {
+    "name": "Product 57",
+    "description": "Sample product description",
+    "price": 5758,
+    "categories": [
+      "Books"
+    ],
+    "stock": 12,
+    "images": []
+  },
+  {
+    "name": "Product 58",
+    "description": "Sample product description",
+    "price": 3315,
+    "categories": [
+      "Books",
+      "Fashion"
+    ],
+    "stock": 11,
+    "images": []
+  },
+  {
+    "name": "Product 59",
+    "description": "Sample product description",
+    "price": 4762,
+    "categories": [
+      "Books",
+      "Electronics"
+    ],
+    "stock": 28,
+    "images": []
+  },
+  {
+    "name": "Product 60",
+    "description": "Sample product description",
+    "price": 9215,
+    "categories": [
+      "Electronics"
+    ],
+    "stock": 41,
+    "images": []
+  }
+]
